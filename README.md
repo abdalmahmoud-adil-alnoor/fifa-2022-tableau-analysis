@@ -2,9 +2,14 @@
 
 A Tableau analysis of the FIFA World Cup 2022, presenting tournament performance through interactive dashboards and visual exploration of teams, matches, and results.
 
+## Results image
+
+![FIFA 2022 Tableau dashboard](dashboard.png)
+
 ## Contents
 
 - `fifa-2022-tableau-analysis.zip` — the complete project archive. Download and extract it to access the Tableau workbook and supporting files.
+- `dashboard.png` — results image shown above.
 - `README.md` — this documentation.
 
 ## What the dashboard covers

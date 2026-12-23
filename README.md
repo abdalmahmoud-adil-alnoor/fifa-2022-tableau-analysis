@@ -23,3 +23,7 @@ A Tableau analysis of the FIFA World Cup 2022, presenting tournament performance
 1. Download `fifa-2022-tableau-analysis.zip` from this repository.
 2. Extract the archive.
 3. Open the Tableau workbook in Tableau Desktop/Public and explore the dashboards.
+
+## Portfolio
+
+Project page: [FIFA 2022 Tableau Analysis by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/fifa-2022-tableau-analysis/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/fifa-2022-tableau-analysis/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)

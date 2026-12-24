@@ -1,0 +1,17 @@
+Match,Date,Stage,Team A,Team B,Goals A,Goals B,Winner,Decided By
+1,2022-12-03,Round of 16,Netherlands,United States,3,1,Netherlands,Regulation
+2,2022-12-03,Round of 16,Argentina,Australia,2,1,Argentina,Regulation
+3,2022-12-04,Round of 16,France,Poland,3,1,France,Regulation
+4,2022-12-04,Round of 16,England,Senegal,3,0,England,Regulation
+5,2022-12-05,Round of 16,Japan,Croatia,1,1,Croatia,Penalties
+6,2022-12-05,Round of 16,Brazil,South Korea,4,1,Brazil,Regulation
+7,2022-12-06,Round of 16,Morocco,Spain,0,0,Morocco,Penalties
+8,2022-12-06,Round of 16,Portugal,Switzerland,6,1,Portugal,Regulation
+9,2022-12-09,Quarter-final,Croatia,Brazil,1,1,Croatia,Penalties
+10,2022-12-09,Quarter-final,Netherlands,Argentina,2,2,Argentina,Penalties
+11,2022-12-10,Quarter-final,Morocco,Portugal,1,0,Morocco,Regulation
+12,2022-12-10,Quarter-final,England,France,1,2,France,Regulation
+13,2022-12-13,Semi-final,Argentina,Croatia,3,0,Argentina,Regulation
+14,2022-12-14,Semi-final,France,Morocco,2,0,France,Regulation
+15,2022-12-17,Third place,Croatia,Morocco,2,1,Croatia,Regulation
+16,2022-12-18,Final,Argentina,France,3,3,Argentina,Penalties
